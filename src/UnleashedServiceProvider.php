@@ -30,7 +30,7 @@ class UnleashedServiceProvider extends ServiceProvider
         $this->mergeConfigFrom(__DIR__.'/../config/unleashed.php', 'unleashed');
 
         $this->app->singleton(Unleashed::class, function(){
-            date_default_timezone_set('NZ');
+            date_default_timezone_set('Pacific/Auckland');
 
             return new Unleashed(
                 apiId: config('unleashed.api_id'),
